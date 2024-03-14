@@ -1,1 +1,1 @@
-Welcome to the learn-java wiki!
+Курс. Java с нуля до Junior + Подготовка к собеседованию
